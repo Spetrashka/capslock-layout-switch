@@ -1,0 +1,7 @@
+{
+  "uuid": "capslock-layout-switch@spetrashka",
+  "name": "Caps Lock layout switch",
+  "description": "Toggles between the two most recently used keyboard layouts on XF86Launch5 (F14, sent by keyd on a short Caps Lock tap) and shows the selected layout in the center of the screen.",
+  "url": "https://github.com/Spetrashka/capslock-layout-switch",
+  "cinnamon-version": ["6.0", "6.2", "6.4", "6.6"]
+}

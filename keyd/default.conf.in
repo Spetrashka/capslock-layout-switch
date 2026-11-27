@@ -1,0 +1,9 @@
+# Managed by capslock-layout-switch (https://github.com/Spetrashka/capslock-layout-switch).
+# Re-run install.sh to change it; uninstall.sh removes it.
+[ids]
+*
+
+[main]
+# Short tap (no other key pressed) -> @TAP_DESC@
+# Hold longer than @TIMEOUT@ ms -> regular Caps Lock.
+capslock = timeout(@TAP@, @TIMEOUT@, capslock)
